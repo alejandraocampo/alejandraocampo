@@ -1,16 +1,36 @@
-## Hi there 👋
+# ¡Hola! Soy Alejandra Ocampo👋
 
-<!--
-**alejandraocampo/alejandraocampo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Analista de Datos Junior | Química Farmacéutica
 
-Here are some ideas to get you started:
+Soy Química Farmacéutica con experiencia en el sector salud y formación en análisis de datos. Actualmente estoy enfocada en desarrollar habilidades para transformar datos en información útil para la toma de decisiones.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A través de proyectos prácticos he trabajado con limpieza y análisis de datos, consultas SQL, estadística, visualización y construcción de dashboards.
+
+### 🛠️ Herramientas
+
+- **Excel:** análisis y visualización de datos.
+- **SQL:** consultas, JOIN, CTE y análisis de datos.
+- **Python:** pandas, NumPy, Matplotlib y Seaborn.
+- **Power BI:** Power Query, DAX y dashboards.
+- **Tableau:** visualización y storytelling con datos.
+
+### 📊 Proyectos destacados
+
+- **RappiPlus:** análisis de negocio con Python, SQL y Power BI.
+- **Andes Retail Group:** dashboard de desempeño comercial en Tableau.
+- **Andes Capital:** análisis comercial inmobiliario en Power BI.
+- **MercadoLibre:** embudo de conversión y retención con SQL.
+- **Landing Page A/B Testing:** análisis estadístico con Python.
+- **ConnectaTel:** análisis exploratorio y segmentación de clientes.
+
+### 🎓 Formación
+
+- Formación en Análisis de Datos — TripleTen, 2026.
+- Química Farmacéutica — Universidad de Antioquia, 2015.
+
+### 📫 Contacto
+
+- LinkedIn: [Mi perfil](https://www.linkedin.com/in/maria-alejandra-ocampo-vallejo-/)
+- Email: alejaocampo57@gmail.com
+
+Gracias por visitar mi portafolio.
